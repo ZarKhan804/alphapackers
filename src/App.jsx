@@ -1,22 +1,24 @@
 import { Routes, Route } from "react-router-dom";
 
-import Home from "./pages/Home";
-import About from "./pages/About";
-import Services from "./pages/Services";
-import DomesticMoving from "./pages/DomesticMoving";
-import InternationalMoving from "./pages/InternationalMoving";
-import OfficeRelocation from "./pages/OfficeRelocation";
-import PackingServices from "./pages/PackingServices";
-import WarehouseStorage from "./pages/WarehouseStorage";
-import VehicleTransportation from "./pages/VehicleTransportation";
-import AirCargo from "./pages/AirCargo";
-import SeaCargo from "./pages/SeaCargo";
-import RoadFreight from "./pages/RoadFreight";
-import Tracking from "./pages/Tracking";
-import Gallery from "./pages/Gallery";
-import Contact from "./pages/Contact";
-import Quote from "./pages/Quote";
-import ScrollToTopPage from "./components/ScrollToTopPage";
+import Home from "./Pages/Home";
+import About from "./Pages/About";
+import Services from "./Pages/Services";
+import DomesticMoving from "./Pages/DomesticMoving";
+import InternationalMoving from "./Pages/InternationalMoving";
+import OfficeRelocation from "./Pages/OfficeRelocation";
+import PackingServices from "./Pages/PackingServices";
+import WarehouseStorage from "./Pages/WarehouseStorage";
+import VehicleTransportation from "./Pages/VehicleTransportation";
+import AirCargo from "./Pages/AirCargo";
+import SeaCargo from "./Pages/SeaCargo";
+import RoadFreight from "./Pages/RoadFreight";
+import Tracking from "./Pages/Tracking";
+import Gallery from "./Pages/Gallery";
+import Contact from "./Pages/Contact";
+import Quote from "./Pages/Quote";
+
+import ScrollToTopPage from "./Components/ScrollToTopPage";
+
 function App() {
   return (
     <>
@@ -39,7 +41,6 @@ function App() {
         <Route path="/gallery" element={<Gallery />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/quote" element={<Quote />} />
-       
       </Routes>
     </>
   );
